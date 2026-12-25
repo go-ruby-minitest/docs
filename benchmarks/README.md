@@ -85,4 +85,4 @@ Each process runs `WARM` untimed passes (to let the JVM/GraalVM JITs warm up),
 then `OUTER` timed passes of a fixed inner loop, timed with a monotonic clock;
 the **best** pass is reported as ns/op. Interpreter start-up is outside the timed
 region. The Go driver and the Ruby script build **identical fixed inputs**.
-Results are published, dated, in `../docs/performance.md`.
+Results are published, dated, in `../content/en/performance.md`.

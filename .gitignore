@@ -1,6 +1,6 @@
-/site/
-.venv/
-__pycache__/
+/public/
+/resources/
+.hugo_build.lock
 
 # built benchmark driver
 /benchmarks/go/bench
