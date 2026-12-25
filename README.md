@@ -32,7 +32,7 @@ published library by pseudo-version — no `replace`), the equivalent
 ## Deploy
 
 Pushing to `main` runs `.github/workflows/docs.yml`, which builds the site with
-Hugo and replaces that version's path, and no other, on the `gh-pages` branch
+Hugo and replaces that version's path, leaving the other versions alone, on the `gh-pages` branch
 (served by GitHub Pages). Pull requests build and check links, and publish
 nothing.
 
