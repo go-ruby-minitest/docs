@@ -9,14 +9,21 @@ built with [Hugo](https://gohugo.io/) and this fleet's [Hextra fork](https://git
 ## Build locally
 
 ```sh
-pip install -r requirements.txt
-mkdocs serve
+git submodule update --init --recursive   # themes/hextra, pinned at a release tag
+hugo server
 ```
+
+## Versions
+
+Each documented version is its own build under `/docs/<version>/`, and
+`/docs/latest/` follows the newest. The version comes from
+`params.docs.version` in `hugo.yaml`: `vMAJOR.MINOR.PATCH` is published as
+`MAJOR.MINOR`, and `main` as `main`. It is `main` today.
 
 ## Benchmarks
 
 The cross-runtime performance harness behind
-[`docs/performance.md`](docs/performance.md) lives in
+[`content/en/performance.md`](content/en/performance.md) lives in
 [`benchmarks/`](benchmarks/): a self-contained Go driver (`go/`, pins the
 published library by pseudo-version — no `replace`), the equivalent
 `ruby/minitest.rb` workload, and `run.sh`. See
@@ -24,8 +31,10 @@ published library by pseudo-version — no `replace`), the equivalent
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/docs.yml`, which `mike deploy`s the
-versioned site to the `gh-pages` branch (served by GitHub Pages).
+Pushing to `main` runs `.github/workflows/docs.yml`, which builds the site with
+Hugo and replaces that version's path, and no other, on the `gh-pages` branch
+(served by GitHub Pages). Pull requests build and check links, and publish
+nothing.
 
 ## License
 

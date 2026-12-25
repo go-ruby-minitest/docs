@@ -69,7 +69,7 @@ res.Passed()     // false on failure/skip/error
 | Repo | What it is |
 | --- | --- |
 | [`minitest`](https://github.com/go-ruby-minitest/minitest) | the library — assertions, run lifecycle, `Result`, spec DSL, `Mock`/`Stub`, and the `Runtime` seam |
-| [`docs`](https://github.com/go-ruby-minitest/docs) | this documentation site (MkDocs Material, versioned with mike) |
+| [`docs`](https://github.com/go-ruby-minitest/docs) | this documentation site (Hugo with the [`tannevaled/hextra`](https://github.com/tannevaled/hextra) fork; one build per version under `/docs/<version>/`, currently `main`) |
 | [`go-ruby-minitest.github.io`](https://github.com/go-ruby-minitest/go-ruby-minitest.github.io) | the organization landing page (Hugo) |
 | [`brand`](https://github.com/go-ruby-minitest/brand) | logo and brand assets |
 
